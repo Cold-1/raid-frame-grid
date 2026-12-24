@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Raid Frame Grid
+## Notes: Arranges the default raid frames as a 2x4 grid of groups instead of one row of 8.
+## Author: Cold
+## Version: 1.0.0
+## IconTexture: Interface\AddOns\RaidFrameGrid\Icon
+## X-License: MIT
+
+RaidFrameGrid.lua
